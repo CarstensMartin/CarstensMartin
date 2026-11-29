@@ -1,280 +1,51 @@
-<h1 align="center">Welcome to my Github account 👨‍💻🚀👋</h1>
-
-<img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50" />
-
-<img src="./images/header.png" width="100%" />
-
-<h2 align="center">Passionate Full-Stack Web Dev from South Africa</h2>
-
-<hr />
-
-<h3 align="left">CONNECT WITH ME:</h3>
-
-<p align="left">
-  <a href="https://linkedin.com/in/carstens-martin" target="blank">
-    <img
-      src="./images/linkedin.gif"
-      alt="carstens-martin"
-      height="100"
-      style="border: 5px solid #555"
-    />
-  </a>
-  <a href="https://discord.gg/#8756" target="blank">
-    <img
-      src="./images/discord.gif"
-      alt="#8756"
-      height="100"
-      style="border: 5px solid #555"
-    />
-  </a>
-
-  <a href="https://www.linkedin.com/in/carstens-martin/overlay/contact-info/" target="blank">
-    <img
-      src="./images/email.gif"
-      alt="carstensmartin@outlook.com"
-      height="100"
-      style="border: 5px solid #555"
-    />
-  </a>
-</p>
-
-<br />
-<hr />
-
-<img
-  align="left"
-  height="180px"
-  width="180px"
-  alt="𝙶𝙸𝙵"
-  src="./images/Octocat.gif"
-/>
-
-<h3 align="left">LANGUAGES AND TOOLS:</h3>
-
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-      alt="react"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img
-      src="https://reactnative.dev/img/header_logo.svg"
-      alt="reactnative"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-      alt="css3"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"
-      alt="docker"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg"
-      alt="express"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-      alt="git"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://heroku.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg"
-      alt="heroku"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-      alt="html5"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
-      alt="java"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a
-    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-    target="_blank"
-    rel="noreferrer"
-  >
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-      alt="javascript"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://jestjs.io" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg"
-      alt="jest"
-      width="40"
-      height="40"
-    />
-  </a>
-  <br />
-  <br />
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg"
-      alt="laravel"
-      width="40"
-      height="40"
-    />
-  </a>
-
-  <a href="https://mochajs.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg"
-      alt="mocha"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-      alt="mongodb"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a
-    href="https://www.microsoft.com/en-us/sql-server"
-    target="_blank"
-    rel="noreferrer"
-  >
-    <img
-      src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg"
-      alt="mssql"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-      alt="mysql"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-      alt="nodejs"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg"
-      alt="php"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg"
-      alt="postman"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg"
-      alt="sass"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg"
-      alt="bash"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-      alt="bootstrap"
-      width="40"
-      height="40"
-    />
-  </a>
-</p>
-
-<br />
-<hr />
-
-<h3 align="left">VISIT MY REPOS:</h3>
-
-<a href="https://github.com/CarstensMartin?tab=repositories" target="blank">
-  <img
-    src="./images/Github Connect.gif"
-    alt="carstens-martin-repos"
-    height="150"
-  />
+<a href="https://getindigital.co.za">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Martin Carstens: full-stack engineer, Chrome extensions, local-first AI tooling, building Get In Digital in Cape Town" src="./assets/banner-dark.svg" width="100%">
+  </picture>
 </a>
 
-<hr />
-
-<p>
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=carstensmartin"
-    alt="carstensmartin"
-  />
+<p align="center">
+  <a href="https://www.linkedin.com/in/carstens-martin/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0f1c31?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzNmYzJmZiIgZD0iTTEyIDEyYTQuNSA0LjUgMCAxIDAgMC05IDQuNSA0LjUgMCAwIDAgMCA5em0wIDJjLTQuNCAwLTggMi4yLTggNXYyaDE2di0yYzAtMi44LTMuNi01LTgtNXoiLz48L3N2Zz4="></a>
+  <a href="https://getindigital.co.za"><img alt="getindigital.co.za" src="https://img.shields.io/badge/getindigital.co.za-0f1c31?style=for-the-badge&logo=googlechrome&logoColor=3fc2ff"></a>
+  <a href="mailto:info@getindigital.co.za"><img alt="Email info@getindigital.co.za" src="https://img.shields.io/badge/info%40getindigital.co.za-0f1c31?style=for-the-badge&logo=maildotru&logoColor=3fc2ff"></a>
 </p>
 
-<p>
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=carstensmartin&show_icons=true&locale=en"
-    alt="carstensmartin"
-  />
-</p>
+## About
 
-<p>
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=carstensmartin&show_icons=true&locale=en&layout=compact"
-    alt="carstensmartin"
-  />
-</p>
+- Full-stack engineer in Cape Town, South Africa, working in JavaScript and TypeScript from the React front end to Node, Express and MongoDB.
+- I build and publish Chrome extensions. [Volume Slider for Google Meet](https://chromewebstore.google.com/detail/volume-slider-for-google/dkiicgaacckipmjgkkckjofigipcgefj) is live on the Chrome Web Store.
+- I build local-first AI tooling: open models running on my own machine through Ollama, wired into business workflows.
+- I test before I ship: Vitest for logic, Playwright for what a person actually sees.
 
-<img src="./images/footer chip.gif" alt="banner" width="100%" />
+## Stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0f1c31?style=flat-square&logo=javascript&logoColor=F7DF1E"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0f1c31?style=flat-square&logo=typescript&logoColor=3178C6"></td>
+  </tr>
+  <tr>
+    <td><b>Front end</b></td>
+    <td><img alt="React" src="https://img.shields.io/badge/React-0f1c31?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Vite" src="https://img.shields.io/badge/Vite-0f1c31?style=flat-square&logo=vite&logoColor=FFC517"> <img alt="Chrome Extensions" src="https://img.shields.io/badge/Chrome%20Extensions-0f1c31?style=flat-square&logo=googlechrome&logoColor=3fc2ff"></td>
+  </tr>
+  <tr>
+    <td><b>Back end and data</b></td>
+    <td><img alt="Node.js" src="https://img.shields.io/badge/Node.js-0f1c31?style=flat-square&logo=nodedotjs&logoColor=5FA04E"> <img alt="Express" src="https://img.shields.io/badge/Express-0f1c31?style=flat-square&logo=express&logoColor=f3f7ff"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0f1c31?style=flat-square&logo=mongodb&logoColor=47A248"></td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td><img alt="Vitest" src="https://img.shields.io/badge/Vitest-0f1c31?style=flat-square&logo=vitest&logoColor=6E9F18"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-0f1c31?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzJFQUQzMyIgZD0iTTcgNC41djE1YTEgMSAwIDAgMCAxLjUuODZsMTIuNS03LjVhMSAxIDAgMCAwIDAtMS43Mkw4LjUgMy42NEExIDEgMCAwIDAgNyA0LjV6Ii8+PC9zdmc+"></td>
+  </tr>
+  <tr>
+    <td><b>AI and tooling</b></td>
+    <td><img alt="Ollama" src="https://img.shields.io/badge/Ollama-0f1c31?style=flat-square&logo=ollama&logoColor=f3f7ff"> <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-0f1c31?style=flat-square&logo=claude&logoColor=D97757"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0f1c31?style=flat-square&logo=docker&logoColor=2496ED"> <img alt="Git" src="https://img.shields.io/badge/Git-0f1c31?style=flat-square&logo=git&logoColor=F05032"></td>
+  </tr>
+</table>
+
+## Currently
+
+Building [Get In Digital](https://getindigital.co.za): websites and practical AI tools for South African small businesses.
+
+<sub>The banner is an animated SVG drawn in code, with an embedded subset font. Source: <a href="./tools/build_banner.py">tools/build_banner.py</a>.</sub>

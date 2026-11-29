@@ -1,0 +1,23 @@
+# Runs tools/readme-check.mjs (vendored from the AI_WORKSPACE skill github-profile-readme)
+# on every push (any branch) and every pull request: broken images, unsafe SVG, stripped
+# HTML, banned dashes and colours, missing alt text, dead links, dark/light pairs, size.
+name: readme-check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: readme-check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - run: node tools/readme-check.mjs .
