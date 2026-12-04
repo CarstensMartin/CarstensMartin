@@ -48,3 +48,4 @@ Pushing to `main` is the deploy (GitHub renders the README). Work on a branch, c
 | Action `readme-check` | LIVE | every push and PR, actions pinned by commit sha; seen red on a missing alt text, then green | 2026-11-29 |
 | Pinned repos | LIVE | exactly one, this repo; set in the profile's "Customize your pins" dialog (GitHub has no API for pins) | 2026-11-29 |
 | Description and topics | LIVE | banner and README check description; topics `github-profile`, `readme`, `svg-animation` | 2026-11-29 |
+| Public repos | LIVE | 3 public: this repo and the 2 Chrome extension privacy-policy repos (`adv-call-outcome-panel-privacy`, `volume-slider-for-google-meet-privacy`, whose Pages sites are the Web Store privacy URLs). 88 coursework repos set private on Martin's yes: 83 `Level-N-Task-*` bootcamp repos and `ITUEA2-44`, `ITPLA1-44-Assignment`, `BlackJack`, `Tamagotchi`, `deliverySystem` (91 public before = 83 + 5 + 3) | 2026-12-04 |
